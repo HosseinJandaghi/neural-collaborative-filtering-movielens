@@ -1,0 +1,21 @@
+# macOS and editors
+.DS_Store
+__MACOSX/
+._*
+.vscode/
+.idea/
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Downloaded dataset and temporary training files
+ml-1m/
+ml-1m.zip
+*.weights.h5

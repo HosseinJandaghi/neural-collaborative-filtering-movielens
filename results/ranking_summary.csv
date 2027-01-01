@@ -1,0 +1,3 @@
+Evaluation,MRR,Average Positive Rank,Median Positive Rank,Average Candidates
+Sampled Test (1 positive + 99 negatives),0.3318159717691328,11.167880794701986,5.0,100.0
+Full-catalog Test,0.03875288563697082,358.53294701986755,167.0,3541.4024834437087
